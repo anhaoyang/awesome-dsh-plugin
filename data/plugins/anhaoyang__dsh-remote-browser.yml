@@ -1,0 +1,6 @@
+url: https://github.com/anhaoyang/dsh-remote-browser
+name: anhaoyang/dsh-remote-browser
+category: remote
+description:
+  en: 'Connect your own logged-in Chrome to DSH as a controlled browser: an outbound-only WS channel pairs an MV3 extension with 9 rb_* agent tools for tabs, snapshots, clicks, typing, JS eval, screenshots and raw CDP passthrough.'
+  zh: '把你自己的带登录态 Chrome 经出站 WS 通道接入 DSH 作为被控端：MV3 扩展配 9 个 rb_* 工具，覆盖标签页、结构快照、点击、输入、JS 执行、截图与 CDP 透传。'
